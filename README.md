@@ -1,3 +1,7 @@
+> [!NOTE]
+> Adjustments made to fit more to F#, and to keep the plans in a .meta/plans directory rather than just plans/
+> Original readme is unchanged below
+
 # improve
 
 An agent skill that audits any codebase and writes implementation plans for other agents to execute.
